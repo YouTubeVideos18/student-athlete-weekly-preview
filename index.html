@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta name="description" content="A simple printable planner concept for student athletes balancing school and sport.">
+  <title>The Student Athlete Weekly — a simpler week starts here</title>
+  <style>
+    :root{--ink:#173e39;--muted:#62736d;--paper:#f8f7f1;--lime:#d9ed9a;--orange:#efaa7e;--line:#dce3d8;--white:#fff;}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased} a{color:inherit} .wrap{max-width:1180px;margin:auto;padding:0 32px}
+    header{height:93px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)} .logo{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:800;letter-spacing:-.03em}.mark{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--lime);font-size:18px}.nav-note{font-size:11px;letter-spacing:.13em;font-weight:750;text-transform:uppercase;color:#6b7d73}
+    main{display:grid;grid-template-columns:1.04fr .96fr;gap:72px;align-items:center;padding:82px 0 72px}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.dot{width:8px;height:8px;background:#8bb85c;border-radius:50%} h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(51px,6.1vw,80px);line-height:1.02;letter-spacing:-.055em;margin:25px 0 23px;max-width:630px} h1 em{font-weight:400;color:#668c55}.pitch{max-width:490px;font-size:16px;line-height:1.75;color:var(--muted);margin:0 0 27px}.benefits{list-style:none;margin:0 0 32px;padding:0;display:grid;gap:14px}.benefits li{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:650}.check{background:#e6f0ce;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;font-size:13px;flex:none}.form-label{font-size:13px;font-weight:750;display:block;margin-bottom:10px}.form-row{display:flex;gap:8px;max-width:500px}input{min-width:0;flex:1;border:1px solid #cdd8ce;background:white;border-radius:6px;padding:15px 16px;font:inherit;font-size:14px;color:var(--ink)}input:focus{outline:2px solid #91b171;outline-offset:2px}button{border:0;border-radius:6px;padding:15px 22px;font:inherit;font-size:13px;font-weight:750;color:white;background:#416259;cursor:not-allowed;opacity:.7}.form-note{font-size:12px;line-height:1.5;color:#6b7b72;margin:10px 0 0;max-width:500px}
+    .visual{position:relative;min-height:545px;background:#dfe9d9;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:42px}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #c3d5c1;border-radius:50%;width:400px;height:400px}.visual:after{width:500px;height:500px}.sheet{z-index:1;width:min(100%,330px);background:#fffefb;border-radius:3px;padding:32px 29px 28px;box-shadow:0 25px 55px #24483c24;transform:rotate(-3deg)}.sheet-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #dfe6db;padding-bottom:15px}.sheet-brand{font-weight:800;font-size:9px;letter-spacing:.11em;text-transform:uppercase}.sheet-star{color:#80a470;font-size:21px}.sheet h2{font-family:Georgia,serif;font-size:30px;letter-spacing:-.04em;font-weight:400;margin:23px 0 5px}.sheet-sub{color:#97a59a;text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:8px;margin-bottom:22px}.day{display:grid;grid-template-columns:35px 1fr;align-items:center;gap:11px;margin-bottom:14px}.day span{font-size:9px;font-weight:800;color:#8ba08d}.day i{display:block;height:1px;background:#e1e8dd}.sheet-bottom{display:flex;gap:10px;margin-top:26px}.box{background:#f3f6ed;padding:12px;flex:1;height:67px;border-radius:3px;font-size:8px;letter-spacing:.08em;font-weight:800;color:#6e8874}.box:last-child{background:#f8eee5}.float-tag{z-index:2;position:absolute;right:14px;bottom:42px;background:var(--lime);padding:14px 17px;font-size:11px;font-weight:800;letter-spacing:.01em;box-shadow:0 10px 25px #24483c16;transform:rotate(4deg)}
+    footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;padding:24px 0 34px;color:#7b8b7f;font-size:12px}footer strong{font-weight:700;color:#557168}
+    @media(max-width:800px){header{height:76px}.wrap{padding:0 22px}main{grid-template-columns:1fr;gap:42px;padding:58px 0}.visual{min-height:460px;grid-row:2}.sheet{width:300px}h1{max-width:600px}.float-tag{right:16px}} @media(max-width:430px){.nav-note{font-size:9px}.form-row{flex-direction:column}button{width:100%}.visual{padding:32px 22px;min-height:420px}.sheet{width:265px;padding:25px}.float-tag{bottom:25px}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><div class="logo"><span class="mark" aria-hidden="true">✳</span> THE STUDENT ATHLETE WEEKLY</div><div class="nav-note">A little more balance</div></header>
+    <main>
+      <section aria-labelledby="headline">
+        <div class="eyebrow"><span class="dot" aria-hidden="true"></span> A printable planner concept</div>
+        <h1 id="headline">Make room for <em>all of it.</em></h1>
+        <p class="pitch">School, practice, and everything in between. The Student Athlete Weekly is a simple printable planner idea designed to help you see your week clearly and make space for what matters.</p>
+        <ul class="benefits">
+          <li><span class="check" aria-hidden="true">✓</span> Map out classes, assignments, and practice</li>
+          <li><span class="check" aria-hidden="true">✓</span> Keep your top goals in one easy-to-see place</li>
+          <li><span class="check" aria-hidden="true">✓</span> Plan time to recharge, not just time to work</li>
+        </ul>
+        <form onsubmit="return false" aria-describedby="form-note">
+          <label class="form-label" for="email">Get launch updates</label>
+          <div class="form-row"><input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email"><button type="button" disabled>Join the waitlist</button></div>
+          <p class="form-note" id="form-note">Preview only — signups are not connected and no email addresses are collected.</p>
+        </form>
+      </section>
+      <aside class="visual" aria-label="Illustration of a printable weekly planner">
+        <div class="sheet" aria-hidden="true"><div class="sheet-top"><span class="sheet-brand">The student athlete weekly</span><span class="sheet-star">✳</span></div><h2>A week with room.</h2><div class="sheet-sub">Make a little space for what matters</div><div class="day"><span>MON</span><i></i></div><div class="day"><span>TUE</span><i></i></div><div class="day"><span>WED</span><i></i></div><div class="day"><span>THU</span><i></i></div><div class="day"><span>FRI</span><i></i></div><div class="day"><span>SAT</span><i></i></div><div class="day"><span>SUN</span><i></i></div><div class="sheet-bottom"><div class="box">THIS WEEK'S FOCUS</div><div class="box">TIME TO RECHARGE</div></div></div><div class="float-tag" aria-hidden="true">MADE FOR REAL LIFE ↗</div>
+      </aside>
+    </main>
+    <footer><span><strong>THE STUDENT ATHLETE WEEKLY</strong> &nbsp;·&nbsp; A concept for your next chapter.</span><span>swap in your own product details here.</span></footer>
+  </div>
+</body>
+</html>
